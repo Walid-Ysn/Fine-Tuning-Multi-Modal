@@ -1,0 +1,11 @@
+factures_fine_tuning_multimodal_explications.ipynb
+factures_fine_tuning_multimodal.ipynb
+
+# Environnement uv
+.venv/
+__pycache__/
+*.pyc
+
+# Sorties d'execution et caches
+.freebuff/
+.ipynb_checkpoints/
